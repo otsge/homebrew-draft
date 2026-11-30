@@ -17,11 +17,12 @@ class Atuin < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/otsge/draft"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "d8b9b5d055bca62e2dbeb6e46add6103a8da314e4d3f28e5777ffe5c957fa373"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "5ab855891db5e3885f41e8758ea723b14f5ed5c587e736a1d3fd676571e09e7e"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "25fdb2f50da44b1d1fb1819e83e84acfb45f003ee618897e22e63045d83a0471"
-    sha256 cellar: :any,                 arm64_linux:       "a334b62fe0a34d85614b93d1f2379b1e77e77788ce37805449bd09ccb8ccb961"
-    sha256 cellar: :any,                 x86_64_linux:      "68785eb0f9b9dfc9493481c01da5a7d5ffe817d86d33de3bb7f1e457bc5fbb50"
+    manifest_sha256 "511a83a7dc21f2f7aba4eb79cefa7d0d1fb8333fb77dd58c9a9ab48ac1dc3128"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a372ede9312498c7a732bfb643fc66b3ac25a7dff82942d8815141033c3f537c"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9270e3500ab7e1affffd6cfa6fccdd41c5eae83ae133d1d377b9fce8b1b96b37"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "13bda62d848248e50121a69f3c1d47a9d0f86bcdfa7b6f235770e27ddc8a6565"
+    sha256 cellar: :any,                 arm64_linux:       "ee0eb62363e3a32daa9e3e38a640f34439896d67c15bd482d7549f03a090ed39"
+    sha256 cellar: :any,                 x86_64_linux:      "8d4f9bd8ffc51c686f706b34f16da7b2a338eb0c14d0214e127cd0a6fcbfff2b"
   end
 
   head do
