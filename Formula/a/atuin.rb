@@ -4,13 +4,13 @@ class Atuin < Formula
   license "MIT"
 
   stable do
-    url "https://github.com/atuinsh/atuin/releases/download/v18.24.8/source.tar.gz"
-    sha256 "2dda9f81e1b42c4f7107aeb7dc8d957f55b43d4b104db73d05caa72a0a675c71"
+    url "https://github.com/atuinsh/atuin/releases/download/v18.25.1/source.tar.gz"
+    sha256 "ee4114ceada5d0acf000b306a1a1479ba6dd1f9fec69612f511a013ffa6fcd12"
 
     # Readd dotfile feature
     patch do
       url "https://www.surge.box.ca/files/atuin-readd-dotfiles-stable.patch"
-      sha256 "3c2ecaba10e0775bb51b9c4294dc320d48f15ae20a87b2200a91db6de64e5635"
+      sha256 "b09eaf9d20a916ba709a0948406f7ad9c746914d1059cd70b894bc074550e40f"
       type :unofficial
     end
   end
