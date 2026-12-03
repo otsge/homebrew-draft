@@ -17,12 +17,12 @@ class Atuin < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/otsge/draft"
-    manifest_sha256 "511a83a7dc21f2f7aba4eb79cefa7d0d1fb8333fb77dd58c9a9ab48ac1dc3128"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "a372ede9312498c7a732bfb643fc66b3ac25a7dff82942d8815141033c3f537c"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "9270e3500ab7e1affffd6cfa6fccdd41c5eae83ae133d1d377b9fce8b1b96b37"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "13bda62d848248e50121a69f3c1d47a9d0f86bcdfa7b6f235770e27ddc8a6565"
-    sha256 cellar: :any,                 arm64_linux:       "ee0eb62363e3a32daa9e3e38a640f34439896d67c15bd482d7549f03a090ed39"
-    sha256 cellar: :any,                 x86_64_linux:      "8d4f9bd8ffc51c686f706b34f16da7b2a338eb0c14d0214e127cd0a6fcbfff2b"
+    manifest_sha256 "5a7e94f5c80198ad295866754b5db2e8efafffdb9d5260a14cfdc72afc80cd2a"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "78506c2568283c12beaab6f987bbd0c4b1dde314faa35b63bea5854dc2d1b9dc"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "6c35ed4e3d77600943368a57f247702321879da26022c6f3a344e8062affbf8e"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "746f903ba32aa04a6f333dc2686d970f2a1f67afc77ed87522c7906749a8bf68"
+    sha256 cellar: :any,                 arm64_linux:       "ebb21a167d804c74a5f35efe384c7671ae7460b6d0804915c42909c00de41789"
+    sha256 cellar: :any,                 x86_64_linux:      "3b89ce58407b9e42df322c103e18d42a3cd4fc8494df2e36ff14a1e768b46679"
   end
 
   head do
