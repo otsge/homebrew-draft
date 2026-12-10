@@ -4,8 +4,8 @@
 class Tart < Formula
   desc "Run macOS and Linux VMs on Apple Hardware"
   homepage "https://github.com/openai/tart"
-  url "https://github.com/openai/tart/releases/download/2.42.0/tart.tar.gz"
-  sha256 "a95dda214b5f676298430d665a8174992e6b300dd20c653385b60481ae819ddf"
+  url "https://github.com/openai/tart/releases/download/2.43.0/tart.tar.gz"
+  sha256 "5816bc7d7c292bea1255a0f6a394d3765b07fe776ed899cf8e8de4459a2c1411"
   license "FSL-1.1-ALv2"
 
   depends_on :macos
