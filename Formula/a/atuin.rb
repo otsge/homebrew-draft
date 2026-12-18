@@ -4,8 +4,8 @@ class Atuin < Formula
   license "MIT"
 
   stable do
-    url "https://github.com/atuinsh/atuin/releases/download/v18.26.0/source.tar.gz"
-    sha256 "65e6519b521220976867d5dedd00b38ba1fdf6a5109ade08c4225d62b3ec344a"
+    url "https://github.com/atuinsh/atuin/releases/download/v18.29.0/source.tar.gz"
+    sha256 "c0d24bf2d9a6885be33b57a3c7ec878d82d697eabfb2eea9d2c2385cbcf8e938"
 
     # Readd dotfile feature
     patch do
